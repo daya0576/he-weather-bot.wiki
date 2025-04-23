@@ -9,7 +9,7 @@
 
 # 2. 设置 API KEY
 根据提示或调用 `/set_api_key` 命令，设置密钥，例如：`foo.re.qweatherapi.com,bar`
-- API KEY：https://console.qweather.com/project?lang=zh
+- API KEY：https://console.qweather.com/project
 - API Host：https://console.qweather.com/setting
 
 
